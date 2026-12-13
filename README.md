@@ -30,7 +30,7 @@ This project demonstrates the core building blocks of a modern analytics pipelin
 
 \## Architecture
 
-
+![Architecture](images/architecture.png)
 
 ```
 
