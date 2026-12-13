@@ -397,4 +397,3 @@ Computer and Embedded Systems student, focused on Data Engineering.
 \- GitHub: \[@mostafamagdy38](https://github.com/mostafamagdy38)
 
 \- LinkedIn: \[Mostafa Magdy](https://www.linkedin.com/in/mostafa-magdy-abdullah/)
-
